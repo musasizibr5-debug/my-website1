@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Website</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+/* HEADER */
+header {
+  background: #0a1f44;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* NAV */
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #0a1f44;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #1b4db3;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+  background: #0a1f44;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Company</h1>
+  <p>We Build Digital Solutions</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h1>Grow Your Business Online</h1>
+  <p>We create modern websites & digital solutions</p>
+  <a class="btn" href="#contact">Get Started</a>
+</div>
+
+<div id="about" class="section">
+  <h2>About Us</h2>
+  <p>We help businesses grow with modern web solutions.</p>
+</div>
+
+<div id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Web Design</div>
+    <div class="card">App Development</div>
+    <div class="card">Business Branding</div>
+  </div>
+</div>
+
+<div id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+  <p>Phone: +971XXXXXXXXX</p>
+</div>
+
+<footer>
+  <p>© 2026 My Company</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/971XXXXXXXXX">💬</a>
+
+</body>
+</html>
